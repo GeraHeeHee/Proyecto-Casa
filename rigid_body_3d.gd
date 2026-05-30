@@ -1,8 +1,8 @@
 extends RigidBody3D
 @onready var spring_arm_3d: SpringArm3D = $SpringArm3D
-var speed = 2
+var speed = 0.5
 var mouse = 0.01
-@export var camera_y_offset: float = 2
+@export var camera_y_offset: float = 13
 
 func _input(event: InputEvent):
 	if event is InputEventMouseMotion:
